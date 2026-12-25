@@ -1,0 +1,207 @@
+{
+  "project": "NaijaBiz Analytics \u2013 Sales & Revenue Intelligence",
+  "synthetic": true,
+  "orders": 3000,
+  "customers": 872,
+  "revenue_ngn": 645262167,
+  "profit_ngn": 192638487,
+  "margin_pct": 29.85,
+  "avg_order_ngn": 215087,
+  "return_rate_pct": 3.9,
+  "forecast_next_month_ngn": 82526814,
+  "monthly_revenue": {
+    "2026-12": {
+      "orders": 407,
+      "revenue_ngn": 90781716,
+      "profit_ngn": 27324990
+    },
+    "2026-11": {
+      "orders": 335,
+      "revenue_ngn": 74703514,
+      "profit_ngn": 22286141
+    },
+    "2026-10": {
+      "orders": 291,
+      "revenue_ngn": 62869478,
+      "profit_ngn": 18877709
+    },
+    "2026-08": {
+      "orders": 263,
+      "revenue_ngn": 61861421,
+      "profit_ngn": 17752462
+    },
+    "2026-07": {
+      "orders": 260,
+      "revenue_ngn": 55407556,
+      "profit_ngn": 17177909
+    },
+    "2026-09": {
+      "orders": 274,
+      "revenue_ngn": 53962226,
+      "profit_ngn": 16220015
+    },
+    "2026-06": {
+      "orders": 221,
+      "revenue_ngn": 53297274,
+      "profit_ngn": 15346776
+    },
+    "2026-04": {
+      "orders": 208,
+      "revenue_ngn": 42932069,
+      "profit_ngn": 12601297
+    },
+    "2026-03": {
+      "orders": 206,
+      "revenue_ngn": 42056577,
+      "profit_ngn": 12377030
+    },
+    "2026-02": {
+      "orders": 182,
+      "revenue_ngn": 39186831,
+      "profit_ngn": 12022969
+    },
+    "2026-05": {
+      "orders": 204,
+      "revenue_ngn": 38584058,
+      "profit_ngn": 11752680
+    },
+    "2026-01": {
+      "orders": 149,
+      "revenue_ngn": 29619447,
+      "profit_ngn": 8898509
+    }
+  },
+  "by_state": {
+    "Oyo": {
+      "orders": 393,
+      "revenue_ngn": 86387465,
+      "profit_ngn": 25419410
+    },
+    "Rivers": {
+      "orders": 380,
+      "revenue_ngn": 85556561,
+      "profit_ngn": 25260419
+    },
+    "Kaduna": {
+      "orders": 364,
+      "revenue_ngn": 84758758,
+      "profit_ngn": 24661884
+    },
+    "Abuja FCT": {
+      "orders": 384,
+      "revenue_ngn": 83983933,
+      "profit_ngn": 25277034
+    },
+    "Enugu": {
+      "orders": 364,
+      "revenue_ngn": 77538821,
+      "profit_ngn": 23210397
+    },
+    "Lagos": {
+      "orders": 364,
+      "revenue_ngn": 76475672,
+      "profit_ngn": 22468419
+    },
+    "Kano": {
+      "orders": 370,
+      "revenue_ngn": 75840676,
+      "profit_ngn": 23689670
+    },
+    "Plateau": {
+      "orders": 381,
+      "revenue_ngn": 74720281,
+      "profit_ngn": 22651254
+    }
+  },
+  "by_category": {
+    "Electronics": {
+      "orders": 510,
+      "revenue_ngn": 283887941,
+      "profit_ngn": 84950381
+    },
+    "Phones & Accessories": {
+      "orders": 530,
+      "revenue_ngn": 212072177,
+      "profit_ngn": 62518469
+    },
+    "Home & Kitchen": {
+      "orders": 484,
+      "revenue_ngn": 77767116,
+      "profit_ngn": 23529059
+    },
+    "Fashion": {
+      "orders": 483,
+      "revenue_ngn": 37744239,
+      "profit_ngn": 11429240
+    },
+    "Beauty": {
+      "orders": 493,
+      "revenue_ngn": 18967813,
+      "profit_ngn": 5729887
+    },
+    "Groceries": {
+      "orders": 500,
+      "revenue_ngn": 14822881,
+      "profit_ngn": 4481451
+    }
+  },
+  "by_channel": {
+    "Jumia": {
+      "orders": 541,
+      "revenue_ngn": 125032618,
+      "profit_ngn": 37274255
+    },
+    "POS Agent": {
+      "orders": 524,
+      "revenue_ngn": 115292772,
+      "profit_ngn": 34980797
+    },
+    "Physical Store": {
+      "orders": 494,
+      "revenue_ngn": 113671091,
+      "profit_ngn": 32583891
+    },
+    "Instagram": {
+      "orders": 495,
+      "revenue_ngn": 102429865,
+      "profit_ngn": 30428555
+    },
+    "WhatsApp": {
+      "orders": 471,
+      "revenue_ngn": 94754716,
+      "profit_ngn": 29189374
+    },
+    "Website": {
+      "orders": 475,
+      "revenue_ngn": 94081105,
+      "profit_ngn": 28181615
+    }
+  },
+  "by_payment": {
+    "Cash": {
+      "orders": 627,
+      "revenue_ngn": 144090205,
+      "profit_ngn": 42257606
+    },
+    "POS Card": {
+      "orders": 594,
+      "revenue_ngn": 137069113,
+      "profit_ngn": 42291002
+    },
+    "Bank Transfer": {
+      "orders": 598,
+      "revenue_ngn": 133270257,
+      "profit_ngn": 39576888
+    },
+    "USSD": {
+      "orders": 586,
+      "revenue_ngn": 118317150,
+      "profit_ngn": 35595120
+    },
+    "Pay on Delivery": {
+      "orders": 595,
+      "revenue_ngn": 112515442,
+      "profit_ngn": 32917871
+    }
+  }
+}
